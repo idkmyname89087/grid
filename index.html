@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Grid Drawing Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <div id="toolbar">
+            <button id="line-tool" class="active">Line Tool</button>
+            <button id="shape-tool">Shape Tool</button>
+            <button id="circle-btn">Circle</button>
+            <button id="rectangle-btn">Rectangle</button>
+            <button id="triangle-btn">Triangle</button>
+            <button id="clear-btn">Clear All</button>
+            <div id="mode-indicator">Line Mode</div>
+        </div>
+        <div id="canvas-container">
+            <canvas id="grid-canvas"></canvas>
+            <canvas id="draw-canvas"></canvas>
+        </div>
+        <div id="instructions">
+            <p>Line Tool: Click one point to highlight (red), click another to draw a line</p>
+            <p>Pan: Drag anywhere or hold Shift and drag</p>
+            <p>Zoom: Scroll wheel to zoom in/out</p>
+            <p>Undo: Ctrl+Z, Redo: Ctrl+Y</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
